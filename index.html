@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kimjeongyoun Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- 포트폴리오 전체 영역 -->
+    <div class="stage">
+
+        <!-- 버블 레이어 -->
+        <div class="bubble-layer" id="bubbleLayer"></div>
+
+        <!-- 포트폴리오 순서 -->
+        <div class="track" id="track">
+
+            <section class="slide"><img src="images/main.jpg" usemap="#map0" alt="main" /></section>
+
+            <!-- 광고 디자인 -->
+            <section class="slide"><img src="images/meta.jpg" usemap="#map1" alt="meta" /></section>
+            <section class="slide"><img src="images/gfa.jpg" usemap="#map2" alt="gfa" /></section>
+            <section class="slide"><img src="images/da.jpg" usemap="#map3" alt="da" /></section>
+            <section class="slide"><img src="images/resizing.jpg" usemap="#map4" alt="resizing" /></section>
+
+            <!-- 기존 포트폴리오 -->
+            <section class="slide"><img src="images/cardnews.jpg" usemap="#map5" alt="sub02" /></section>
+            <section class="slide"><img src="images/event.jpg" usemap="#map6" alt="sub03" /></section>
+            <section class="slide"><img src="images/brand.jpg" usemap="#map7" alt="sub04" /></section>
+            <section class="slide"><img src="images/app.jpg" usemap="#map8" alt="sub05" /></section>
+            <section class="slide"><img src="images/website.jpg" usemap="#map9" alt="sub06" /></section>
+            <section class="slide"><img src="images/graphic.jpg" usemap="#map10" alt="sub07" /></section>
+            <section class="slide"><img src="images/postcard.jpg" usemap="#map11" alt="sub08" /></section>
+            <section class="slide"><img src="images/tshirt.jpg" usemap="#map12" alt="sub09" /></section>
+
+            <!-- 프로필 -->
+            <section class="slide"><img src="images/profile.jpg" usemap="#map13" alt="profile" /></section>
+
+            <!-- MYSELF -->
+            <section class="slide"><img src="images/myself01.jpg" usemap="#map14" alt="myself01" /></section>
+            <section class="slide"><img src="images/myself02.jpg" usemap="#map15" alt="myself02" /></section>
+            <section class="slide"><img src="images/myself03.jpg" usemap="#map16" alt="myself03" /></section>
+
+            <!-- 마지막 페이지 -->
+            <section class="slide"><img src="images/fin.jpg" usemap="#map17" alt="fin" /></section>
+
+        </div>
+    </div>
+
+
+    <!-- MAIN -->
+    <map name="map0">
+        <area shape="rect" coords="1672,43,1841,212" href="#go1" alt="go meta" />
+    </map>
+
+
+    <!-- META -->
+    <map name="map1">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#stay1" alt="stay meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go0" alt="prev main" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go2" alt="next gfa" />
+
+        <!-- META MORE VIEW 01 -->
+        <area shape="rect" coords="717,427,846,461"
+            href="javascript:void(0)"
+            data-popup="meta01.html"
+            data-popup-size="square"
+            alt="open meta01 popup" />
+
+        <!-- META MORE VIEW 02 -->
+        <area shape="rect" coords="989,427,1118,461"
+            href="javascript:void(0)"
+            data-popup="meta02.html"
+            data-popup-size="square"
+            alt="open meta02 popup" />
+
+        <!-- META MORE VIEW 03 -->
+        <area shape="rect" coords="1260,427,1389,461"
+            href="javascript:void(0)"
+            data-popup="meta03.html"
+            data-popup-size="square"
+            alt="open meta03 popup" />
+
+        <!-- META MORE VIEW 04 -->
+        <area shape="rect" coords="1532,427,1661,461"
+            href="javascript:void(0)"
+            data-popup="meta04.html"
+            data-popup-size="square"
+            alt="open meta04 popup" />
+
+        <!-- META MORE VIEW 05 -->
+        <area shape="rect" coords="717,700,846,734"
+            href="javascript:void(0)"
+            data-popup="meta05.html"
+            data-popup-size="square"
+            alt="open meta05 popup" />
+
+        <!-- META MORE VIEW 06 -->
+        <area shape="rect" coords="989,700,1118,734"
+            href="javascript:void(0)"
+            data-popup="meta06.html"
+            data-popup-size="square"
+            alt="open meta06 popup" />
+
+        <!-- META MORE VIEW 07 -->
+        <area shape="rect" coords="1260,700,1389,734"
+            href="javascript:void(0)"
+            data-popup="meta07.html"
+            data-popup-size="square"
+            alt="open meta07 popup" />
+
+        <!-- META MORE VIEW 08 -->
+        <area shape="rect" coords="1532,700,1661,734"
+            href="javascript:void(0)"
+            data-popup="meta08.html"
+            data-popup-size="square"
+            alt="open meta08 popup" />
+    </map>
+
+
+    <!-- GFA -->
+    <map name="map2">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go1" alt="prev meta" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go3" alt="next da" />
+    </map>
+
+
+    <!-- DA -->
+    <map name="map3">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go2" alt="prev gfa" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go4" alt="next resizing" />
+
+        <!-- DA MORE VIEW 01 -->
+        <area shape="rect" coords="1115,620,1317,674"
+            href="javascript:void(0)"
+            data-popup="da01.html"
+            data-popup-size="square"
+            alt="open da01 video popup" />
+
+        <!-- DA MORE VIEW 02 -->
+        <area shape="rect" coords="1550,620,1752,674"
+            href="javascript:void(0)"
+            data-popup="da02.html"
+            data-popup-size="square"
+            alt="open da02 video popup" />
+    </map>
+
+
+    <!-- RESIZING -->
+    <map name="map4">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go3" alt="prev da" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go5" alt="next cardnews" />
+
+        <!-- RESIZING MORE VIEW 01 -->
+        <area shape="rect" coords="681,620,882,673"
+            href="javascript:void(0)"
+            data-popup="resizing01.html"
+            data-popup-size="resizing"
+            alt="open resizing01 popup" />
+
+        <!-- RESIZING MORE VIEW 02 -->
+        <area shape="rect" coords="1117,620,1317,673"
+            href="javascript:void(0)"
+            data-popup="resizing02.html"
+            data-popup-size="resizing"
+            alt="open resizing02 popup" />
+
+        <!-- RESIZING MORE VIEW 03 -->
+        <area shape="rect" coords="1551,620,1752,673"
+            href="javascript:void(0)"
+            data-popup="resizing03.html"
+            data-popup-size="resizing"
+            alt="open resizing03 popup" />
+    </map>
+
+
+    <!-- SUB02 : CARD NEWS -->
+    <map name="map5">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go4" alt="prev resizing" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go6" alt="next event" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more05.html"
+            alt="open more05 popup" />
+    </map>
+
+
+    <!-- SUB03 : EVENT -->
+    <map name="map6">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go5" alt="prev cardnews" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go7" alt="next brand" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more04.html"
+            alt="open more04 popup" />
+    </map>
+
+
+    <!-- SUB04 : BRAND -->
+    <map name="map7">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go6" alt="prev event" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go8" alt="next app" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more06.html"
+            alt="open more06 popup" />
+    </map>
+
+
+    <!-- SUB05 : APP -->
+    <map name="map8">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go7" alt="prev brand" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go9" alt="next website" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more03.html"
+            alt="open more03 popup" />
+
+        <area shape="rect" coords="378,527,578,580"
+            href="https://www.figma.com/proto/jiNwVLCR2ggsU1SnmxIWAj/%EA%B0%9C%EC%9D%B8%EB%AA%A8%EB%B0%94%EC%9D%BC%EB%94%94%EC%9E%90%EC%9D%B8?page-id=0%3A1&node-id=1-136&viewport=877%2C64%2C0.6&t=TxFrZEMEAcVc5J8S-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A136"
+            target="_blank" rel="noopener noreferrer"
+            alt="open figma prototype" />
+    </map>
+
+
+    <!-- SUB06 : WEBSITE -->
+    <map name="map9">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go8" alt="prev app" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go10" alt="next graphic" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="158,528,357,580"
+            href="javascript:void(0)" data-popup="more01.html"
+            alt="open more01 popup" />
+
+        <area shape="rect" coords="378,527,578,580"
+            href="https://kimjeongyoun17-sketch.github.io/website/index.html"
+            target="_blank" rel="noopener noreferrer"
+            alt="go website" />
+    </map>
+
+
+    <!-- SUB07 : GRAPHIC -->
+    <map name="map10">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go9" alt="prev website" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go11" alt="next postcard" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more02.html"
+            alt="open more02 popup" />
+    </map>
+
+
+    <!-- SUB08 : POSTCARD -->
+    <map name="map11">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go10" alt="prev graphic" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go12" alt="next tshirt" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more08.html"
+            alt="open more08 popup" />
+    </map>
+
+
+    <!-- SUB09 : T-SHIRT -->
+    <map name="map12">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="698,794,737,834" href="#go11" alt="prev postcard" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go13" alt="next profile" />
+
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+
+        <area shape="rect" coords="156,530,356,580"
+            href="javascript:void(0)" data-popup="more07.html"
+            alt="open more07 popup" />
+    </map>
+
+
+    <!-- PROFILE -->
+    <map name="map13">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#stay13" alt="stay profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+    </map>
+
+
+    <!-- MYSELF01 -->
+    <map name="map14">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#stay14" alt="stay myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go13" alt="prev profile" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go15" alt="next myself02" />
+    </map>
+
+
+    <!-- MYSELF02 -->
+    <map name="map15">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go14" alt="prev myself01" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go16" alt="next myself03" />
+    </map>
+
+
+    <!-- MYSELF03 -->
+    <map name="map16">
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go15" alt="prev myself02" />
+        <area shape="rect" coords="1179,794,1217,834" href="#go17" alt="next fin" />
+    </map>
+
+
+    <!-- FIN -->
+    <map name="map17">
+        <area shape="rect" coords="1673,45,1841,213" href="#go0" alt="go main" />
+        <area shape="rect" coords="158,114,225,132" href="#go0" alt="go main" />
+        <area shape="rect" coords="651,113,753,132" href="#go1" alt="go meta" />
+        <area shape="rect" coords="1179,113,1256,131" href="#go13" alt="go profile" />
+        <area shape="rect" coords="1679,113,1761,132" href="#go14" alt="go myself01" />
+
+        <area shape="rect" coords="698,794,737,834" href="#go16" alt="prev myself03" />
+        <area shape="rect" coords="1179,794,1217,834" href="#stay17" alt="stay end" />
+    </map>
+
+
+    <!-- POPUP MODAL -->
+    <div class="popup-dim" id="popupDim" aria-hidden="true"></div>
+
+    <div class="popup" id="popup" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+        <button class="popup-close" id="popupClose" type="button" aria-label="close popup">✕</button>
+
+        <iframe id="popupFrame"
+            title="popup content"
+            src="about:blank"
+            allow="autoplay; fullscreen"
+            loading="eager">
+        </iframe>
+    </div>
+
+</body>
+
+</html>
